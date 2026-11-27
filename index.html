@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Portfólio | Enzo Maurício</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- Navbar Padronizada com Âncoras -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio">Portfólio | Enzo Maurício</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#desafio01">Desafio 01</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#desafio02">Desafio 02</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#desafio03">Desafio 03</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#desafio04">Desafio 04</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#desafio05">Desafio 05</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Início / Cabeçalho -->
+    <header id="inicio" class="bg-primary text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Jornada Bootstrap 5</h1>
+            <p class="lead">Portal de Portfólio e Desafios Práticos - 2º Ano DS | SESI/SENAI Campo Largo</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        
+        <!-- Menu de Acesso Rápido (Cards Originais) -->
+        <section class="mb-5 pb-4 border-bottom">
+            <div class="row text-center mb-4">
+                <div class="col">
+                    <h2>Meus Desafios</h2>
+                    <p class="text-muted">Acesse abaixo as soluções desenvolvidas para cada demanda.</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Desafio 01</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Cartão de Perfil</h6>
+                            <p class="card-text">Cartão digital centralizado com foto circular e botões de contato.</p>
+                            <a href="#desafio01" class="btn btn-primary mt-auto">Acessar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Desafio 02</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Galeria Responsiva</h6>
+                            <p class="card-text">Sistema de Grid com 12 colunas adaptável para celular, tablet e desktop.</p>
+                            <a href="#desafio02" class="btn btn-primary mt-auto">Acessar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Desafio 03</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Landing Page</h6>
+                            <p class="card-text">Navbar colapsável e seção Hero alinhada com Flexbox.</p>
+                            <a href="#desafio03" class="btn btn-primary mt-auto">Acessar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Desafio 04</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Formulário Completo</h6>
+                            <p class="card-text">Tela de cadastro com campos lado a lado e grupos de entrada.</p>
+                            <a href="#desafio04" class="btn btn-primary mt-auto">Acessar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Desafio 05</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Painel Administrativo</h6>
+                            <p class="card-text">Dashboard com alerta, tabela responsiva, badges e modal.</p>
+                            <a href="#desafio05" class="btn btn-primary mt-auto">Acessar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DESAFIO 01: Cartão de Perfil -->
+        <section id="desafio01" class="py-5 border-bottom">
+            <h2 class="text-center fw-bold mb-4">Desafio 01 - Cartão de Perfil</h2>
+            <div class="d-flex justify-content-center">
+                <div class="card shadow p-4 text-center" style="max-width: 380px; width: 100%;">
+                    <div class="card-body">
+                        <img src="Foto.jpg" alt="Foto Perfil" class="rounded-circle border border-2 border-primary mb-3 shadow" width="120" height="120" style="object-fit: cover;">
+                        <h3 class="card-title fw-bold">Enzo Maurício</h3>
+                        <h6 class="card-subtitle mb-3 text-muted">Desenvolvedor Full Stack</h6>
+                        <p class="card-text small text-secondary">Estudante do 2º ano de Desenvolvimento de Sistemas no SESI/SENAI Campo Largo.</p>
+                        <div class="d-grid gap-2">
+                            <a href="https://github.com" target="_blank" class="btn btn-dark">GitHub</a>
+                            <a href="https://linkedin.com" target="_blank" class="btn btn-outline-primary">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DESAFIO 02: Galeria Responsiva -->
+        <section id="desafio02" class="py-5 border-bottom">
+            <h2 class="text-center fw-bold mb-4">Desafio 02 - Galeria Responsiva</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Card 1" style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Projeto Web 01</h5>
+                            <p class="card-text text-muted small">Desenvolvimento front-end utilizando componentes modernos do Bootstrap 5.</p>
+                            <a href="#desafio02" class="btn btn-primary mt-auto">Ver Detalhes</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Card 2" style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Projeto Web 02</h5>
+                            <p class="card-text text-muted small">Estruturação de grids responsivos para múltiplos dispositivos.</p>
+                            <a href="#desafio02" class="btn btn-primary mt-auto">Ver Detalhes</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Card 3" style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Projeto Web 03</h5>
+                            <p class="card-text text-muted small">Aplicações escaláveis com foco em experiência de usuário.</p>
+                            <a href="#desafio02" class="btn btn-primary mt-auto">Ver Detalhes</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DESAFIO 03: Landing Page -->
+        <section id="desafio03" class="py-5 border-bottom">
+            <h2 class="text-center fw-bold mb-4">Desafio 03 - Landing Page</h2>
+            <div class="py-5 px-4 bg-dark text-white rounded shadow">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <h1 class="display-4 fw-bold">Inovação em Sistemas</h1>
+                        <p class="lead text-light">Soluções tecnológicas avançadas desenvolvidas com Bootstrap 5 e padrões modernos de design.</p>
+                        <a href="#desafio03" class="btn btn-primary btn-lg mt-3">Saiba Mais</a>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=600&q=80" alt="Landing Page" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DESAFIO 04: Formulário Completo -->
+        <section id="desafio04" class="py-5 border-bottom">
+            <h2 class="text-center fw-bold mb-4">Desafio 04 - Formulário</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow-sm p-4">
+                        <h3 class="mb-4 fw-bold">Criar Conta</h3>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-sm-6">
+                                    <label class="form-label">Nome</label>
+                                    <input type="text" class="form-control" placeholder="Enzo" required>
+                                </div>
+                                <div class="col-sm-6">
+                                    <label class="form-label">Sobrenome</label>
+                                    <input type="text" class="form-control" placeholder="Maurício" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Usuário</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text">@</span>
+                                        <input type="text" class="form-control" placeholder="EnzoMaurício" required>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Área de Interesse</label>
+                                    <select class="form-select" required>
+                                        <option value="" selected disabled>Escolha uma opção...</option>
+                                        <option value="1">Front-end</option>
+                                        <option value="2">Back-end</option>
+                                        <option value="3">Full Stack</option>
+                                    </select>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-primary w-100">Cadastrar</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DESAFIO 05: Painel Administrativo -->
+        <section id="desafio05" class="py-5">
+            <div class="alert alert-warning alert-dismissible fade show d-flex justify-content-between align-items-center mb-4" role="alert">
+                <div><strong>Atenção:</strong> Sistema atualizado com sucesso.</div>
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold">Desafio 05 - Painel Administrativo</h2>
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalRegistro">
+                    + Novo Registro
+                </button>
+            </div>
+
+            <div class="card shadow-sm">
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle mb-0">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>#ID</th>
+                                <th>Nome</th>
+                                <th>Status</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#01</td>
+                                <td>Ana Souza</td>
+                                <td><span class="badge bg-warning text-dark">Pendente</span></td>
+                                <td><button class="btn btn-sm btn-outline-secondary">Editar</button></td>
+                            </tr>
+                            <tr>
+                                <td>#02</td>
+                                <td>Carlos Lima</td>
+                                <td><span class="badge bg-success">Ativo</span></td>
+                                <td><button class="btn btn-sm btn-outline-secondary">Editar</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal do Desafio 05 -->
+    <div class="modal fade" id="modalRegistro" tabindex="-1" aria-labelledby="modalRegistroLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="modalRegistroLabel">Novo Registro</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Nome</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="text-end">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                            <button type="submit" class="btn btn-success">Salvar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">&copy; 2026 - Enzo Maurício | SESI/SENAI Campo Largo</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
